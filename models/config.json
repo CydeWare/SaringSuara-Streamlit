@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "max_vocab": 10000,
+  "max_len": 50,
+  "embedding_dim": 64,
+  "batch_size": 64,
+  "epochs": 8,
+  "threshold": 0.5,
+  "padding": "post",
+  "truncating": "post",
+  "architecture_version": "four_models_v1"
+}

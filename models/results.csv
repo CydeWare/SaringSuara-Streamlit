@@ -1,0 +1,5 @@
+Scenario,Parameters,Train Time (s),Test Accuracy,Precision,Recall,F1-Score
+Baseline (Standard LSTM),"675,137",78.48,0.7363,0.7199,0.5113,0.598
+E1 (Bidirectional LSTM),"710,209",135.0,0.8966,0.8458,0.8932,0.8688
+E2 (1D-CNN + LSTM Hybrid),"687,489",57.07,0.9048,0.8993,0.8465,0.8721
+E3 (Gated Recurrent Unit),"667,073",77.34,0.915,0.901,0.8745,0.8875
